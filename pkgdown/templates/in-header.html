@@ -14,6 +14,7 @@
   "datePublished": "2026-07-08",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "isAccessibleForFree": true,
+  "keywords": ["open data", "washdata", "faecal sludge management", "emptying and transport", "GPS tracking", "sanitation", "Kampala", "Uganda"],
   "creator": [
     {
       "@type": "Person",
@@ -34,13 +35,34 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
     "name": "openwashdata",
     "url": "https://openwashdata.org/pages/gallery/data/"
   },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Kampala, Uganda"
+  },
+  "temporalCoverage": "2015-03-30/2015-06-25",
+  "isBasedOn": ["https://doi.org/10.3390/su9020194"],
   "variableMeasured": [
     {
       "@type": "PropertyValue",
@@ -93,25 +115,25 @@
       "@type": "DataDownload",
       "name": "trips.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/main/inst/extdata/trips.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/v1.0.0/inst/extdata/trips.csv"
     },
     {
       "@type": "DataDownload",
       "name": "trips.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/main/inst/extdata/trips.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/v1.0.0/inst/extdata/trips.xlsx"
     },
     {
       "@type": "DataDownload",
       "name": "trucks.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/main/inst/extdata/trucks.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/v1.0.0/inst/extdata/trucks.csv"
     },
     {
       "@type": "DataDownload",
       "name": "trucks.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/main/inst/extdata/trucks.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fslogisticskampala/v1.0.0/inst/extdata/trucks.xlsx"
     }
   ]
 }

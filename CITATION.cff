@@ -4,8 +4,9 @@
 # ------------------------------------------------
  
 cff-version: 1.2.0
-message: 'To cite package "fslogisticskampala" in publications use:'
-type: software
+message: If you use this dataset, please cite both the data package and the original
+  article listed under references.
+type: dataset
 license: CC-BY-4.0
 title: 'fslogisticskampala: Data on Faecal Sludge Transporting Logistics in Kampala,
   Uganda'
@@ -29,4 +30,37 @@ contact:
   given-names: Lars
   email: lars@lse.de
   orcid: https://orcid.org/0000-0003-2196-5015
+keywords:
+- open data
+- washdata
+- faecal sludge management
+- emptying and transport
+- GPS tracking
+- sanitation
+- Kampala
+- Uganda
+references:
+- type: article
+  title: GIS Analysis and Optimisation of Faecal Sludge Logistics at City-Wide Scale
+    in Kampala, Uganda
+  authors:
+  - family-names: Schoebitz
+    given-names: Lars
+    orcid: https://orcid.org/0000-0003-2196-5015
+  - family-names: Bischoff
+    given-names: Fabian
+  - family-names: Lohri
+    given-names: Christian
+  - family-names: Niwagaba
+    given-names: Charles
+  - family-names: Siber
+    given-names: Rosi
+  - family-names: Strande
+    given-names: Linda
+  journal: Sustainability
+  year: '2017'
+  volume: '9'
+  issue: '2'
+  doi: 10.3390/su9020194
+  start: '194'
 
